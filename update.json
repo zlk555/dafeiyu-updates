@@ -2,12 +2,12 @@
   "versionCode": 1,
   "versionName": "1.0.0",
   "apkUrl": "https://github.com/zlk555/dafeiyu-updates/releases/download/v1.0.0/dafeiyu-1.0.0.apk",
-  "sha256": "eb0a5cd7e2ad8127f67aecb6b392fc6de95f664678c008d21a844f10d5697681",
+  "sha256": "fa273ab684db1c826c16a594829afdc418e573750caa5568fd0b340b903cd1a3",
   "size": 592090,
   "changelog": [
     "首个版本：DeepSeek 流式对话（思考过程 / 联网搜索 / 图片理解 / SVG 绘图）",
     "应用内更新：GitHub update.json，下载后校验 SHA-256、包名、版本与签名",
-    "修复 Android 17 首次启动闪退（WindowInsetsController 调用时机）"
+    "修复 Android 17 首次启动闪退；老版本设置自动迁移到默认 GitHub 更新源"
   ],
   "publishedAt": "2026-12-24"
 }
