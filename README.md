@@ -9,7 +9,7 @@
 ## 安装
 
 - 支持 Android 10+；目标设备为 ColorOS 17 / Android 17。
-- 首次侧载需允许「安装未知应用」；如遇 Android 17 开发者验证拦截，可使用电脑 `adb install -r dafeiyu-1.0.0.apk`。
+- 首次侧载需允许「安装未知应用」；如遇 Android 17 开发者验证拦截，可使用电脑 `adb install -r dafeiyu-1.1.0.apk`。
 - 应用内更新会校验 SHA-256、包名、版本号与签名证书，安装前需用户在系统界面确认。
 
 ## 更新机制
