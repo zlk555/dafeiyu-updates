@@ -1,13 +1,14 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/zlk555/dafeiyu-updates/releases/download/v1.1.0/dafeiyu-1.1.0.apk",
-  "sha256": "1425b3e00887557b724fbbf8a2e1a63aa7243a91f2a8a63418d1ab4ca1c61a87",
-  "size": 596186,
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrl": "https://github.com/zlk555/dafeiyu-updates/releases/download/v1.2.0/dafeiyu-1.2.0.apk",
+  "sha256": "06d8bdc733d457589abd170d0f0804f04ff48fcc6336a42ed18e39f81931c31a",
+  "size": 600282,
   "changelog": [
-    "新增：设置中查询 DeepSeek API 余额（官方 /user/balance 接口）",
-    "新增：一键跳转 DeepSeek 官方充值页与用量/账单页",
-    "优化：抽屉底部增加余额与充值入口"
+    "新增：每次回复后显示本轮花费估算（按 DeepSeek 官网定价与 token 用量）",
+    "新增：余额不足 5 元提醒「大白饭要吃完啦」",
+    "新增：上下文超过上限 50% 提醒「上下文有点长了，接下来的对话会很贵喔」",
+    "优化：对话结束与启动时自动查询余额；两种提醒使用 #9980F6 配色"
   ],
-  "publishedAt": "2026-12-25"
+  "publishedAt": "2026-12-27"
 }
